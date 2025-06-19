@@ -1,0 +1,59 @@
+name,rendiment_scale,quality,cost_per_hour,src_langs,tgt_langs,experience,task_type_counts,industry_sector_counts,working_days,start_working,end_working,Translator,SAT_valid,SAT_penalty,SAT_reasons
+Akos,0.8889412328969057,6.0,23.0,"['Spanish (Iberian)', 'English']",['Hungarian'],3,"{'ProofReading': 2, 'Translation': 1}","{'Consumer Discretionary': 1, 'Industrials': 1, 'Information Technology': 1}","[1, 1, 0, 1, 1, 0, 1]",8,18,Akos,True,35,"Sector mismatch
+ Cost too high"
+Martina,0.8237349259757512,7.28,38.121212121212125,"['English', 'Spanish (Iberian)']","['German', 'Greek', 'Hungarian', 'Czech', 'Estonian', 'Polish', 'Romanian', 'Slovenian', 'Chinese (Simplified)', 'Bulgarian', 'Dutch', 'Swedish', 'Norwegian', 'Turkish', 'Slovak', 'Russian', 'Danish', 'Finnish', 'Korean', 'Japanese', 'French']",100,"{'Translation': 94, 'ProofReading': 4, 'Miscellaneous': 2}","{'Health Care': 46, 'Industrials': 35, 'Information Technology': 10, 'Entretaintment': 6, 'Materials': 2, 'Energy': 1}","[1, 1, 1, 1, 1, 0, 0]",8,18,Martina,True,35,"Sector mismatch
+ Cost too high"
+Aino,0.7375763628355454,6.839130434782609,44.41666666666666,"['English', 'Danish', 'Swedish', 'Spanish (Iberian)', 'Italian', 'Spanish (Global)', 'Dutch', 'German', 'French', 'Polish', 'Greek']","['Norwegian', 'English', 'German', 'Spanish (Iberian)', 'French', 'Italian', 'Dutch', 'Flemish', 'Finnish', 'Swedish', 'Danish', 'Latvian', 'Lithuanian', 'Maltese', 'Greek', 'English (UK)', 'Polish', 'French (Switzerland)', 'Slovak', 'Romanian', 'Hungarian', 'Czech']",230,"{'Translation': 188, 'ProofReading': 26, 'Miscellaneous': 13, 'Management': 3}","{'Industrials': 62, 'Public Institution': 55, 'Information Technology': 41, 'Consumer Discretionary': 23, 'Entretaintment': 15, 'Health Care': 13, 'Real Estate': 10, 'Energy': 7, 'Consumer Staples': 2, 'Utilities': 1, 'Materials': 1}","[1, 1, 1, 1, 1, 0, 0]",8,18,Aino,True,35,"Sector mismatch
+ Cost too high"
+Jan,0.8359693765587612,6.761904761904762,38.5,"['English', 'Russian', 'German', 'Czech', 'Spanish (Iberian)']","['Czech', 'Russian', 'Polish', 'Hungarian', 'English', 'Croat', 'Latvian', 'Lithuanian', 'Bulgarian', 'Arabic', 'Turkish', 'Hebrew', 'Ukrainian', 'Greek', 'Romanian', 'Slovak', 'Slovenian']",126,"{'Translation': 75, 'ProofReading': 40, 'Miscellaneous': 11}","{'Information Technology': 62, 'Consumer Discretionary': 40, 'Industrials': 16, 'Health Care': 7, 'Energy': 1}","[1, 1, 1, 1, 1, 1, 0]",9,19,Jan,True,35,"Sector mismatch
+ Cost too high"
+Madeleine,0.8453235528951164,7.055555555555555,29.7,"['English', 'Spanish (Iberian)', 'German', 'Italian']","['French', 'German', 'Russian', 'Spanish (Iberian)', 'Hungarian', 'Romanian', 'English', 'English (UK)']",18,{'DTP': 18},"{'Industrials': 10, 'Consumer Discretionary': 3, 'Energy': 1, 'Entretaintment': 1, 'Consumer Staples': 1, 'Health Care': 1, 'Information Technology': 1}","[1, 1, 1, 1, 1, 0, 1]",9,19,Madeleine,True,50,"Sector mismatch
+ Missing task type experience
+ Cost too high"
+Abigail,0.6778919216003068,6.849397590361446,28.79310344827586,"['Spanish (Iberian)', 'English', 'German', 'English (UK)', 'French', 'Polish', 'Italian', 'English (US)', 'Catalan']","['German', 'Italian', 'Japanese', 'Spanish (Iberian)', 'Polish', 'French', 'English', 'Russian', 'English (UK)', 'Spanish (Global)', 'English (US)', 'Catalan', 'Hungarian', 'Greek', 'Swedish', 'Portuguese (Iberian)', 'Bulgarian', 'Slovak', 'Norwegian', 'Korean', 'Urdu']",166,"{'DTP': 136, 'Engineering': 20, 'Miscellaneous': 9, 'Translation': 1}","{'Consumer Discretionary': 74, 'Industrials': 46, 'Materials': 9, 'Entretaintment': 9, 'Health Care': 8, 'Information Technology': 8, 'Communication Services': 3, 'Energy': 3, 'Consumer Staples': 2, 'Public Institution': 2, 'Education & Culture': 1, 'Financials': 1}","[1, 1, 1, 1, 1, 0, 0]",8,18,Abigail,True,50,"Sector mismatch
+ Missing task type experience
+ Cost too high"
+Beatriz,0.9291987889518614,6.947559115179253,21.83333333333333,"['English', 'Spanish (Iberian)']","['Galician', 'Spanish (Iberian)', 'English', 'Spanish (Global)', 'Spanish (LA)', 'Slovak', 'Basque', 'Catalan', 'Quechua', 'German']",5244,"{'Translation': 2696, 'PostEditing': 1747, 'Miscellaneous': 495, 'ProofReading': 252, 'LanguageLead': 54}","{'Information Technology': 4290, 'Communication Services': 872, 'Consumer Discretionary': 31, 'Industrials': 17, 'Health Care': 12, 'Consumer Staples': 12, 'Technology Hardware': 4, 'Consumer Services': 3, 'Public Institution': 1, 'Technology Services': 1, 'Financials': 1}","[1, 1, 1, 1, 1, 1, 1]",9,19,Beatriz,False,35,"Unsupported language pair
+ Sector mismatch
+ Cost too high"
+Juraj,0.9012063416657738,5.4,33.666666666666664,"['English', 'Spanish (Iberian)']","['Slovak', 'Czech']",5,"{'Translation': 4, 'ProofReading': 1}","{'Health Care': 2, 'Industrials': 2, 'Energy': 1}","[1, 1, 1, 1, 1, 0, 0]",9,19,Juraj,False,35,"Unsupported language pair
+ Sector mismatch
+ Cost too high"
+Daniil,0.8697630050069989,7.8,23.0,"['Spanish (Iberian)', 'English']",['Russian'],30,"{'Translation': 21, 'ProofReading': 9}","{'Industrials': 12, 'Consumer Discretionary': 7, 'Information Technology': 6, 'Energy': 2, 'Materials': 1, 'Communication Services': 1, 'Health Care': 1}","[1, 1, 1, 1, 1, 0, 0]",10,20,Daniil,False,35,"Unsupported language pair
+ Sector mismatch
+ Cost too high"
+Nikolay,0.6005728223522033,7.092783505154639,30.142857142857142,"['Spanish (Iberian)', 'Spanish (Global)', 'English']","['Russian', 'Ukrainian']",97,"{'Translation': 79, 'ProofReading': 11, 'Miscellaneous': 4, 'DTP': 2, 'Management': 1}","{'Public Institution': 34, 'Information Technology': 20, 'Industrials': 18, 'Consumer Discretionary': 15, 'Health Care': 4, 'Materials': 3, 'Financials': 3}","[1, 1, 1, 1, 1, 0, 0]",9,19,Nikolay,False,35,"Unsupported language pair
+ Sector mismatch
+ Cost too high"
+Maria Isabel,0.8740144467559365,6.856373429084381,23.27272727272728,"['English', 'Czech', 'German', 'Spanish (Iberian)', 'Portuguese (Brazil)']","['Spanish (Global)', 'Spanish (Iberian)', 'English', 'Spanish (LA)', 'Spanish (Mexico)', 'Spanish (US)']",1114,"{'Translation': 509, 'ProofReading': 445, 'PostEditing': 90, 'Miscellaneous': 67, 'LanguageLead': 2, 'Engineering': 1}","{'Consumer Discretionary': 407, 'Industrials': 181, 'Health Care': 160, 'Information Technology': 132, 'Communication Services': 125, 'Real Estate': 68, 'Consumer Staples': 20, 'Materials': 7, 'Financials': 5, 'Utilities': 3, 'Communication services': 2, 'Energy': 2, 'Consumer Services': 1, 'Technology Services': 1}","[1, 1, 1, 1, 1, 1, 1]",9,19,Maria Isabel,False,35,"Unsupported language pair
+ Sector mismatch
+ Cost too high"
+Bela,0.8370760638178296,7.25,28.0,['English'],['Hungarian'],4,"{'Translation': 2, 'ProofReading': 2}","{'Industrials': 3, 'Health Care': 1}","[1, 1, 1, 0, 1, 0, 1]",8,18,Bela,False,35,"Unsupported language pair
+ Sector mismatch
+ Cost too high"
+Martin,0.7057696245647256,7.4,21.5,['English'],['Slovak'],5,"{'Translation': 3, 'ProofReading': 2}","{'Industrials': 4, 'Entretaintment': 1}","[1, 1, 1, 0, 1, 0, 0]",5,15,Martin,False,35,"Unsupported language pair
+ Sector mismatch
+ Cost too high"
+Eleni,0.9212793658161942,7.8,40.5,"['Spanish (Iberian)', 'English']",['Greek'],5,{'ProofReading': 5},"{'Information Technology': 2, 'Industrials': 2, 'Entretaintment': 1}","[0, 1, 0, 1, 1, 0, 0]",6,16,Eleni,False,35,"Unsupported language pair
+ Sector mismatch
+ Cost too high"
+Victor,0.8856251682841023,6.855670103092783,18.0,"['Catalan', 'Spanish (Global)', 'English', 'Spanish (Iberian)', 'German', 'Italian', 'French']","['Catalan', 'Spanish (Global)', 'Spanish (Iberian)', 'Spanish (LA)', 'English', 'Basque', 'Portuguese (Brazil)', 'Galician', 'Italian', 'Portuguese (Iberian)', 'French', 'Quechua', 'German', 'Russian', 'Polish', 'Valencian', 'Quiche']",582,"{'Engineering': 454, 'ProofReading': 38, 'Miscellaneous': 34, 'Translation': 31, 'DTP': 17, 'Miscelaneous': 8}","{'Information Technology': 401, 'Consumer Discretionary': 64, 'Health Care': 47, 'Industrials': 39, 'Communication Services': 12, 'Public Institution': 5, 'Consumer Staples': 4, 'Materials': 3, 'Financials': 3, 'Utilities': 2, 'Technology Hardware': 2}","[1, 1, 1, 1, 1, 0, 0]",9,19,Victor,False,35,"Unsupported language pair
+ Sector mismatch
+ Cost too high"
+Nicolas,0.7243195064095651,6.333333333333333,35.27272727272727,['English'],"['French', 'Spanish (Iberian)', 'Italian', 'Slovak', 'Russian']",12,{'DTP': 12},"{'Industrials': 8, 'Consumer Discretionary': 2, 'Entretaintment': 1, 'Materials': 1}","[1, 1, 1, 1, 1, 1, 1]",9,19,Nicolas,False,50,"Unsupported language pair
+ Sector mismatch
+ Missing task type experience
+ Cost too high"
+Maximiliano,0.8990103704700412,10.0,44.0,['Czech'],['Spanish (Iberian)'],1,{'Translation': 1},{'Health Care': 1},"[0, 0, 1, 0, 0, 0, 0]",13,23,Maximiliano,False,50,"Unsupported language pair
+ Sector mismatch
+ Missing task type experience
+ Cost too high"
+Estela,0.9211674149561148,6.826923076923077,25.745098039215687,"['English', 'Catalan', 'Spanish (Global)', 'Spanish (Iberian)', 'German', 'French', 'Swedish', 'Dutch', 'Italian']","['Portuguese (Brazil)', 'Catalan', 'Spanish (Iberian)', 'Spanish (Global)', 'Spanish (LA)', 'Galician', 'Basque', 'English', 'French', 'Italian', 'Portuguese (Iberian)', 'Quiche', 'German', 'Polish', 'Bulgarian']",988,"{'Engineering': 759, 'Translation': 94, 'DTP': 51, 'ProofReading': 46, 'Miscellaneous': 36, 'Miscelaneous': 1, 'Management': 1}","{'Information Technology': 385, 'Health Care': 256, 'Industrials': 125, 'Consumer Discretionary': 89, 'Communication Services': 80, 'Energy': 16, 'Materials': 13, 'Real Estate': 9, 'Financials': 5, 'Consumer Staples': 2, 'Consumer Durables': 2, 'Consumer Services': 2, 'Technology Services': 2, 'Education & Culture': 1, 'Health Technology': 1}","[1, 1, 1, 1, 1, 0, 0]",9,19,Estela,False,35,"Unsupported language pair
+ Sector mismatch
+ Cost too high"
+Anastasia,0.7792497169608457,7.0,27.0,['English'],['Russian'],1,{'ProofReading': 1},{'Information Technology': 1},"[1, 0, 0, 0, 0, 0, 0]",4,14,Anastasia,False,35,"Unsupported language pair
+ Sector mismatch
+ Cost too high"
+Jaroslav,0.9621316767689838,7.5,25.0,['English'],['Czech'],2,{'ProofReading': 2},{'Energy': 2},"[1, 1, 0, 1, 0, 0, 0]",7,17,Jaroslav,False,35,"Unsupported language pair
+ Sector mismatch
+ Cost too high"

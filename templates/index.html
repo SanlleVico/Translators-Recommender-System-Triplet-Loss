@@ -1,0 +1,328 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>iDisk AI Triplet Translator Finder</title>
+<style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f9fa;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+        .block {
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        h1 {
+            color: #c0392b;
+            margin-bottom: 10px;
+        }
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        .form-buttons {
+            margin-top: 30px;
+            text-align: center;
+        }
+        .form-buttons button {
+            margin: 10px;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .search-btn {
+            background-color: #27ae60;
+            color: white;
+        }
+        .reset-btn {
+            background-color: #95a5a6;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+<div class="block">
+<h1>iDisc AI Triplet Translator Finder</h1>
+<p>Defineix la tasca i trobarem els millors traductors disponibles</p>
+</div>
+<form action="/search" method="post">
+<label>Source Language:</label>
+<select name="source_language" required="">
+<option value="Arabic">Arabic</option>
+<option value="Basque">Basque</option>
+<option value="Catalan">Catalan</option>
+<option value="Chinese (Simplified)">Chinese (Simplified)</option>
+<option value="Czech">Czech</option>
+<option value="Danish">Danish</option>
+<option value="Dutch">Dutch</option>
+<option value="English">English</option>
+<option value="English (UK)">English (UK)</option>
+<option value="English (US)">English (US)</option>
+<option value="Estonian">Estonian</option>
+<option value="French">French</option>
+<option value="French (Canadian)">French (Canadian)</option>
+<option value="Galician">Galician</option>
+<option value="German">German</option>
+<option value="Greek">Greek</option>
+<option value="Italian">Italian</option>
+<option value="Japanese">Japanese</option>
+<option value="Korean">Korean</option>
+<option value="Norwegian">Norwegian</option>
+<option value="Persian">Persian</option>
+<option value="Polish">Polish</option>
+<option value="Portuguese (Brazil)">Portuguese (Brazil)</option>
+<option value="Portuguese (Iberian)">Portuguese (Iberian)</option>
+<option value="Portuguese (SOURCE)">Portuguese (SOURCE)</option>
+<option value="Quechua">Quechua</option>
+<option value="Russian">Russian</option>
+<option value="Slovak">Slovak</option>
+<option value="Spanish (Global)">Spanish (Global)</option>
+<option value="Spanish (Iberian)">Spanish (Iberian)</option>
+<option value="Spanish (LA)">Spanish (LA)</option>
+<option value="Spanish (Mexico)">Spanish (Mexico)</option>
+<option value="Spanish (SOURCE)">Spanish (SOURCE)</option>
+<option value="Swedish">Swedish</option>
+</select>
+<label>Target Language:</label>
+<select name="target_language" required="">
+<option value="">--</option>
+<option value="Arabic">Arabic</option>
+<option value="Asturian">Asturian</option>
+<option value="Aymara">Aymara</option>
+<option value="Azeri">Azeri</option>
+<option value="Bahasa">Bahasa</option>
+<option value="Basque">Basque</option>
+<option value="Bulgarian">Bulgarian</option>
+<option value="Catalan">Catalan</option>
+<option value="Chinese (Simplified)">Chinese (Simplified)</option>
+<option value="Chinese(Traditional)">Chinese(Traditional)</option>
+<option value="Croat">Croat</option>
+<option value="Czech">Czech</option>
+<option value="Danish">Danish</option>
+<option value="Dutch">Dutch</option>
+<option value="English">English</option>
+<option value="English (UK)">English (UK)</option>
+<option value="English (US)">English (US)</option>
+<option value="Estonian">Estonian</option>
+<option value="Finnish">Finnish</option>
+<option value="Flemish">Flemish</option>
+<option value="French">French</option>
+<option value="French (Canadian)">French (Canadian)</option>
+<option value="French (Switzerland)">French (Switzerland)</option>
+<option value="Fulah">Fulah</option>
+<option value="Galician">Galician</option>
+<option value="German">German</option>
+<option value="Greek">Greek</option>
+<option value="Guaraní">Guaraní</option>
+<option value="Hebrew">Hebrew</option>
+<option value="Hungarian">Hungarian</option>
+<option value="Indonesian">Indonesian</option>
+<option value="Irish">Irish</option>
+<option value="Italian">Italian</option>
+<option value="Japanese">Japanese</option>
+<option value="Kazakh">Kazakh</option>
+<option value="Korean">Korean</option>
+<option value="Latvian">Latvian</option>
+<option value="Lithuanian">Lithuanian</option>
+<option value="Majorcan">Majorcan</option>
+<option value="Maltese">Maltese</option>
+<option value="Mixteco">Mixteco</option>
+<option value="Norwegian">Norwegian</option>
+<option value="Persian">Persian</option>
+<option value="Polish">Polish</option>
+<option value="Portuguese (Brazil)">Portuguese (Brazil)</option>
+<option value="Portuguese (Iberian)">Portuguese (Iberian)</option>
+<option value="Portuguese (SOURCE)">Portuguese (SOURCE)</option>
+<option value="Qeqchi">Qeqchi</option>
+<option value="Quechua">Quechua</option>
+<option value="Quiche">Quiche</option>
+<option value="Romanian">Romanian</option>
+<option value="Russian">Russian</option>
+<option value="Scottish">Scottish</option>
+<option value="Slovak">Slovak</option>
+<option value="Slovenian">Slovenian</option>
+<option value="Spanish (Argentina)">Spanish (Argentina)</option>
+<option value="Spanish (Chile)">Spanish (Chile)</option>
+<option value="Spanish (Global)">Spanish (Global)</option>
+<option value="Spanish (Iberian)">Spanish (Iberian)</option>
+<option value="Spanish (LA)">Spanish (LA)</option>
+<option value="Spanish (Mexico)">Spanish (Mexico)</option>
+<option value="Spanish (US)">Spanish (US)</option>
+<option value="Swedish">Swedish</option>
+<option value="Turkish">Turkish</option>
+<option value="Ukrainian">Ukrainian</option>
+<option value="Urdu">Urdu</option>
+<option value="Uzbek">Uzbek</option>
+<option value="Valencian">Valencian</option>
+</select>
+<label>Task Type:</label>
+<select name="task_type">
+<option value="">--</option>
+<option value="DTP">DTP</option>
+<option value="Engineering">Engineering</option>
+<option value="LanguageLead">LanguageLead</option>
+<option value="Management">Management</option>
+<option value="Miscelaneous">Miscelaneous</option>
+<option value="Miscellaneous">Miscellaneous</option>
+<option value="PostEditing">PostEditing</option>
+<option value="ProofReading">ProofReading</option>
+<option value="ProofReadingOnly">ProofReadingOnly</option>
+<option value="Spotcheck">Spotcheck</option>
+<option value="TEST">TEST</option>
+<option value="Training">Training</option>
+<option value="Translation">Translation</option>
+<option value="TranslationOnly">TranslationOnly</option>
+</select>
+<label>Min Quality (1-10):</label>
+<input max="10" min="1" name="average_quality_evaluation" type="number"/>
+<label>Max Cost per Hour (€):</label>
+<input min="1" name="average_cost_per_hour" step="1" type="number"/>
+<label>Sector:</label>
+<select name="sector">
+<option value="">--</option>
+<option value="Business Services">Business Services</option>
+<option value="Commercial &amp; Professional Services">Commercial &amp; Professional Services</option>
+<option value="Commercial Services">Commercial Services</option>
+<option value="Communication">Communication</option>
+<option value="Communication Services">Communication Services</option>
+<option value="Communication services">Communication services</option>
+<option value="Consumer Discretionary">Consumer Discretionary</option>
+<option value="Consumer Durables">Consumer Durables</option>
+<option value="Consumer Goods">Consumer Goods</option>
+<option value="Consumer Services">Consumer Services</option>
+<option value="Consumer Staples">Consumer Staples</option>
+<option value="Consumer discretionary">Consumer discretionary</option>
+<option value="Consumer staples">Consumer staples</option>
+<option value="Education &amp; Culture">Education &amp; Culture</option>
+<option value="Energy">Energy</option>
+<option value="Entretaintment">Entretaintment</option>
+<option value="Financials">Financials</option>
+<option value="Health Care">Health Care</option>
+<option value="Health Technology">Health Technology</option>
+<option value="Industrials">Industrials</option>
+<option value="Information Technology">Information Technology</option>
+<option value="Materials">Materials</option>
+<option value="Non-Cyclical Consumer Goods">Non-Cyclical Consumer Goods</option>
+<option value="Non-Energy Minerals">Non-Energy Minerals</option>
+<option value="Non-Profit">Non-Profit</option>
+<option value="Non-profit">Non-profit</option>
+<option value="Producer Durables">Producer Durables</option>
+<option value="Producer Manufacturing">Producer Manufacturing</option>
+<option value="Public Administration &amp; Defense">Public Administration &amp; Defense</option>
+<option value="Public Institution">Public Institution</option>
+<option value="Real Estate">Real Estate</option>
+<option value="Technology">Technology</option>
+<option value="Technology Hardware">Technology Hardware</option>
+<option value="Technology Services">Technology Services</option>
+<option value="Telecommunication">Telecommunication</option>
+<option value="Utilities">Utilities</option>
+</select>
+<label>Min Experience (tasks):</label>
+<input  min="0" name="experience" step="1" type="number"/>
+<label>Delivery Date:</label>
+<input name="delivery_date" type="date"/>
+<!-- <label>Nombre de resultats a mostrar:</label>
+<input min="1" name="num_results" type="number" value="20"/>-->
+<div class="form-buttons">
+<button class="search-btn" type="submit">🔍 Find the best translator</button>
+<button class="reset-btn" onclick="window.location.href='/'" type="button">↩ Back to the start</button>
+</div>
+<div class="example-buttons">
+<button onclick="fillExample('Marti')" type="button">🔁 Martí</button>
+<button onclick="fillExample('Nahikari Felipe / Eduvigis')" type="button">🔁 Nahikari Felipe / Eduvigis</button>
+<button onclick="fillExample('Akos')" type="button">🔁 Akos</button>
+<button onclick="fillExample('Random')" type="button">🔁 Random</button>
+</div>
+</form>
+<script>
+        function fillExample(name) {
+            const examples = {
+                "Marti": {
+                    source_language: "English",
+                    target_language: "Spanish (Iberian)",
+                    task_type: "Translation",
+                    average_quality_evaluation: 7,
+                    average_cost_per_hour: 100,
+                    sector: "Information Technology",
+                    experience: 8                    
+                },
+                "Nahikari Felipe / Eduvigis": {
+                    source_languageuage: "Arabic",
+                    target_language: "Spanish (Iberian)",
+                    task_type: "Translation",
+                    average_quality_evaluation: 4,
+                    average_cost_per_hour: 28,
+                    sector: "Industrials",
+                    experience: 8                    
+                },
+                "Akos": {
+                    source_language: "Spanish (Iberian)",
+                    target_language: "Hungarian",
+                    task_type: "ProofReading",
+                    average_quality_evaluation: "",
+                    average_cost_per_hour: "",
+                    sector: "",
+                    experience: ""
+                },
+                 "Random": {
+                    source_language: "English",
+                    target_language: "Catalan",
+                    task_type: "Translation",
+                    average_quality_evaluation: "8",
+                    average_cost_per_hour: "18",
+                    sector: "",
+                    experience: "100"                  
+                }
+            };
+            const data = examples[name];
+            for (let key in data) {
+                const el = document.getElementsByName(key)[0];
+                if (el) el.value = data[key];
+            }
+        }
+    </script>
+
+
+
+
+
+
+<div id="loading-message" style="display: none; margin-top: 20px; font-size: 1.2em; color: #444;">
+    ⏳ Searching for Your Best Translator...
+</div>
+
+<script>
+document.querySelector("form").addEventListener("submit", function() {
+    document.getElementById("loading-message").style.display = "block";
+});
+</script>
+</div>
+
+</body>
+</html>

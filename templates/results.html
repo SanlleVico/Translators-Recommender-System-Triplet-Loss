@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Best translators found</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f8f9fa; margin: 0; padding: 0; }
+        .container { max-width: 1100px; margin: 40px auto; padding: 20px; }
+        .block { text-align: center; margin-bottom: 30px; }
+        h2 { color: #2c3e50; margin: auto; margin-bottom: 10px;  }
+
+        h1 {
+            color: #c0392b;
+            margin-bottom: 10px;
+        }
+        .translator-list { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .translator-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 300px;
+            padding: 20px;
+            position: relative;
+        }
+        .translator-card h2 { margin-top: 0; color: #34495e; }
+        .translator-card p { margin: 6px 0; font-size: 0.95em; color: #555; }
+        .score { font-size: 1.2em; font-weight: bold; color: #27ae60; }
+        .reason { color: #e74c3c; font-size: 0.9em; }
+        .back-btn {
+            display: block;
+            margin: 30px auto;
+            padding: 10px 20px;
+            background-color: #95a5a6;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            text-align: center;
+            cursor: pointer;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        .field { background-color: #f0f4f8; padding: 6px; border-radius: 6px; margin-bottom: 6px; }
+        .podium-1 { border-left: 6px solid gold; }
+        .podium-2 { border-left: 6px solid silver; }
+        .podium-3 { border-left: 6px solid #cd7f32; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>iDisc AI Triplet Translator Finder</h2>
+
+
+    <div class="block">
+        <h1>✅ Suitable Translators</h1>
+    </div>
+
+    
+    {% if suitable|length == 0 %}
+        <p style="text-align:center; color: #888;">Sorry, no suitable translators were found.</p>
+    {% else %}
+        <div class="translator-list">
+            {% for t in suitable %}
+            <div class="translator-card podium-{{ loop.index if loop.index <= 3 else '' }}">
+                
+                <h2>{{ loop.index }}. {{ t.name }}</h2>
+                <div class="field"><strong>Time Rendiment:</strong> {{ "%.2f"|format(t.rendiment_scale) }}</div>
+                <div class="field"><strong>Average Quality:</strong> {{ "%.2f"|format(t.quality) }}</div>
+                <div class="field"><strong>Cost:</strong> {{ "%.2f"|format(t.cost_per_hour) }} €/h</div>
+                <div class="field"><strong>Source:</strong> {{ t.src_langs | join(", ") }}</div>
+                <div class="field"><strong>Target:</strong> {{ t.tgt_langs | join(", ") }}</div>
+                <div class="field"><strong>Experience:</strong> {{ t.experience }} tasks</div>
+                <div class="field"><strong>Task Types:</strong> {% for k,v in t.task_types.items() %}{{ k }}: {{ v }}{% if not loop.last %}, {% endif %}{% endfor %}</div>
+                <div class="field"><strong>Sectors:</strong> {% for k,v in t.sectors.items() %}{{ k }}: {{ v }}{% if not loop.last %}, {% endif %}{% endfor %}</div>
+                <div class="field"><strong>Working Days:</strong>
+                    {% set days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"] %}
+                    {% for i in range(t.working_days|length) %}
+                        {% if t.working_days[i] == 1 %}{{ days[i] }}{% if not loop.last %}, {% endif %}{% endif %}
+                    {% endfor %}
+                </div>
+                <div class="field"><strong>Start:</strong> {{ t.start_working }}h</div>
+                <div class="field"><strong>End:</strong> {{ t.end_working }}h</div>
+            </div>
+            {% endfor %}
+        </div>
+    {% endif %}
+
+    <div class="block">
+    </br>
+        <h1 style="color: #c0392b;">🚫 UnSATable Translators</h1>
+    </div>
+    {% if unsuitable|length == 0 %}
+        <p style="text-align:center; color: #aaa;">No unsuitable translators were identified.</p>
+    {% else %}
+        <div class="translator-list">
+            {% for t in unsuitable %}
+            <div class="translator-card" style="border-left: 6px solid #e74c3c;">
+                <h2>{{ t.name }}</h2>
+                <div class="field"><strong>Time Rendiment:</strong> {{ "%.2f"|format(t.rendiment_scale) }}</div>
+                <div class="field"><strong>Average Quality:</strong> {{ "%.2f"|format(t.quality) }}</div>
+                <div class="field"><strong>Cost:</strong> {{ "%.2f"|format(t.cost_per_hour) }} €/h</div>                
+                <div class="field"><strong>Source:</strong> {{ t.src_langs | join(", ") }}</div>
+                <div class="field"><strong>Target:</strong> {{ t.tgt_langs | join(", ") }}</div>
+                <div class="field"><strong>Experience:</strong> {{ t.experience }} tasks</div>
+                <div class="field"><strong>Task Types:</strong> {% for k,v in t.task_types.items() %}{{ k }}: {{ v }}{% if not loop.last %}, {% endif %}{% endfor %}</div>
+                <div class="field"><strong>Sectors:</strong> {% for k,v in t.sectors.items() %}{{ k }}: {{ v }}{% if not loop.last %}, {% endif %}{% endfor %}</div>
+                <div class="field"><strong>Working Days:</strong>
+                    {% set days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"] %}
+                    {% for i in range(t.working_days|length) %}
+                        {% if t.working_days[i] == 1 %}{{ days[i] }}{% if not loop.last %}, {% endif %}{% endif %}
+                    {% endfor %}
+                </div>
+                <div class="field"><strong>Start:</strong> {{ t.start_working }}h</div>
+                <div class="field"><strong>End:</strong> {{ t.end_working }}h</div>
+               
+                <div class="reason"><strong>Reasons:</strong> {{ t.reasons }}</div>
+            </div>
+            {% endfor %}
+        </div>
+    {% endif %}
+
+    <a href="/" class="back-btn">↩ Back to the start</a>
+</div>
+</body>
+</html>

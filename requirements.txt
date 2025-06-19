@@ -1,0 +1,12 @@
+flask
+seaborn
+torch
+torchvision
+pandas
+numpy
+scikit-learn
+matplotlib
+joblib
+pytorch-metric-learning
+faiss-cpu
+z3
