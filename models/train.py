@@ -21,7 +21,7 @@ from scrub import X_frequent, X_rare, y_frequent
 #------------------------------------------------------------------------------------------------------------------------
 #
 #          Welcome to our training file. For a further understanding of every part of the code, please we recommend you
-#          to have a look at the jupyther notebook, where you will find much more explanations in markdowns.
+#          to have a look at the readme notebook, where you will find much more explanations in markdowns.
 #
 #------------------------------------------------------------------------------------------------------------------------
 
