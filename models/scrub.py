@@ -134,10 +134,10 @@ joblib.dump(scaler_task, os.path.join(base_dir, "scaler_task.pkl"))
 #Converts data to PyTorch tensors
 
 # Step 1: Original label encoding
-task_labels = tasks_df["TRANSLATOR"]#0                  Victor
+task_labels = tasks_df["TRANSLATOR"]
 valid_mask = task_labels.notna()#0  True, rows have non-missing translator values
 
-y_cat = task_labels[valid_mask].astype("category")#0                  Victor
+y_cat = task_labels[valid_mask].astype("category")
 original_X = X_tasks[valid_mask.to_numpy()]
 original_y = y_cat
 
