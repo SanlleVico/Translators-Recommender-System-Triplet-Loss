@@ -1,1 +1,0 @@
-python3: can't open file '/home/alex/Desktop/UNI/2º/Synthesis Project/interface/Triplet Loss Interface/inference.py': [Errno 2] No such file or directory
