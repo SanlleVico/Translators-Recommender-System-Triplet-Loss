@@ -115,18 +115,18 @@ def evaluate_translator(task, translator, violation_counter):
 
 query = pd.read_csv("last_query_SAT.csv").iloc[0]
 
-print("QUERY REBUDA A SAT SOLVER 4 comentado (last_query_SAT.csv):\n", query)      # -----------------------------------------------------ALEX
+print("QUERY REBUDA A SAT SOLVER 4 comentado (last_query_SAT.csv):\n", query)
 print("Columnes presents a last_query.csv:", list(query.index))
 
 
 task = build_task(
     src_lang=query["source_language"],
     tgt_lang=query["target_language"],
-    sector=query["sector"],  # ----------------------------------------------------- ALEX
+    sector=query["sector"], 
     max_cost=query["average_cost_per_hour"],  # puedes ajustar estos valores    
-    min_quality=query["average_quality_evaluation"],  ####  ---------------------------------------------  ALEX
-    min_experience=query["experience"],  # ------------------------------------------------------- ALEX
-    required_task_types=query["task_type"] # -----------------------------------------------------ALEX    
+    min_quality=query["average_quality_evaluation"], 
+    min_experience=query["experience"], 
+    required_task_types=query["task_type"]   
 )
 
 
