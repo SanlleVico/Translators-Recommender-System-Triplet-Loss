@@ -121,7 +121,7 @@ def search():
 
 
 
-    # RESULTATS DE SAT   -------------- post Hector
+    # RESULTATS DE SAT 
     
 
     import ast
