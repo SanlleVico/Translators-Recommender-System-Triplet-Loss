@@ -172,7 +172,26 @@ if violation_counter:
 else:
     print("No violations. All translators matched perfectly!")
 
+# === Métricas adicionales ===
 
+total_translators = len(translators)
+total_violations = sum(violation_counter.values())
+translators_with_violations = len([r for r in valid_translators + invalid_translators if r["issues"]])
+
+avg_violations_per_translator = total_violations / total_translators if total_translators else 0
+percentage_with_violations = (translators_with_violations / total_translators * 100) if total_translators else 0
+
+print("\n=== Additional metrics ===")
+print(f"Total translators evaluated: {total_translators}")
+print(f"Total constraint violations: {total_violations}")
+print(f"Average violations per translator: {avg_violations_per_translator:.2f}")
+print(f"Percentage of translators with at least one violation: {percentage_with_violations:.2f}%")
+
+# Average violations per constraint
+print("\nAverage violations per constraint:")
+for constraint, count in sorted_violations:
+    avg = count / total_translators if total_translators else 0
+    print(f"{constraint}: {avg:.2f} per translator")
 
 
 
