@@ -134,7 +134,7 @@ This command will install the following libraries:
   * `faiss-cpu` (Note: `z3` is also listed in your requirements, `z3-solver` is the correct package name for Python. Ensure your `requirements.txt` uses `z3-solver` if you encounter issues.)
 
 ### Download and add general.csv
-Due to its size, the general dataset cannot be uploaded here. To run the model, it is necessary to download the file "Final data for the Project.xlsx" from the Virtual Campus, and save it as a .csv file with the name "general.csv and attach it into the main branch of this repository, with all the other datasets.
+Due to its size, the general dataset cannot be uploaded here. To run the model, it is necessary to download the file "Final data for the Project.xlsx" from the Virtual Campus, and save only the file named "Data" as a .csv file with the name "general.csv", and attach it into the main branch of this repository, with all the other datasets.
 
 ## 5\. Running the Application
 
