@@ -28,7 +28,7 @@ GENERAL_CSV_PATH = os.path.join(BASE_DIR, "..", "general.csv")
 #------------------------------------------------------------------------------------------------------------------------
 #
 #          Welcome to our inference file. For a further understanding of every part of the code, please we recommend you
-#          to have a look at the jupyther notebook, where you will find much more explanations in markdowns.
+#          to have a look at the Readme notebook, where you will find much more explanations.
 #
 #------------------------------------------------------------------------------------------------------------------------
 
