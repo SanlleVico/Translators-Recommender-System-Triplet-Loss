@@ -186,6 +186,8 @@ This script acts as a **constraint satisfaction solver**. It takes the top 20 tr
 
   * `final_dataset.csv`: Contains the raw, comprehensive data about the translators, including their skills, experience, languages, and performance metrics.
   * `general.csv`: Contains raw data about past translation tasks, including task types, language pairs, sectors, and which translator was assigned.
+  * `translators.csv`: Contains the raw, comprehensive data about the schedules of the translators, including their starting and ending hours of a working day, and their working days during the week.
+  * `translators_costs.csv`: Contains raw data about language pairs that each translator domain, as well as their usual hourly rates.
 
 ## 8\. Support Files
 
