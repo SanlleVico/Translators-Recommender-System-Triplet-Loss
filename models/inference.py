@@ -277,11 +277,10 @@ query_raw_triplet = pd.DataFrame([{
 print("\n DataFrame Final per al model:")
 print(query_raw.to_string(index=False))
 print("Columnes:", list(query_raw.columns))
- # --------------------------------------------------------- ALEX
 
 # 2. Preprocess
 encoder = joblib.load(ENCODER_PATH)
-# encoder.handle_unknown = 'ignore'  # Ensure it ignores unknown categories ***************************************** ALEX
+# encoder.handle_unknown = 'ignore' 
 query_preprocessed = preprocess_query_task(query_raw_triplet, encoder)
 
 # 3. Normalize
