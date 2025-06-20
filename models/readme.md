@@ -80,7 +80,13 @@ This is the **main inference script** that takes a new task query, processes it,
       * Saves the detailed information of the top 20 recommended translators (before SAT solver filtering) to `top_20_translators.csv`.
       * **Calls `subprocess.run(["python", "models/sat4_comentado.py"])`**: This is a crucial step where the control is passed to the SAT solver script to apply further constraints.
 
+
 -----
+
+### `model/inference2.py`
+This is a modified file adapted so it can compute additional metrics after the SAT filtering. Minimal changes, it also stores the name of the original translator that was assigned to a specific existent task (ground truth). Notice this file is not designed to be used with the User Interface, as it has not been tested and was only used for diagnostics. To run the system use inference.py.
+
+----
 
 ### `models/sat4_comentado.py`
 
@@ -105,6 +111,36 @@ This script acts as a **constraint satisfaction solver** that refines the list o
       * **Exports results to CSV**: The `export_sat_results` function saves a final CSV file named `top_SAT_translators.csv`. This file includes all 20 initial candidates from `inference.py`, augmented with `SAT_valid` (boolean indicating if they passed hard constraints), `SAT_penalty` (their penalty score for soft constraints), and `SAT_reasons` (a list of violated constraints).
 
 -----
+
+### `model/sat5.py`
+This is a modified file adapted so it can compute additional metrics after the SAT filtering. Notice this file is not designed to be used with the User Interface, as it has not been tested and was only used for diagnostics. To run the system use sat4_comentado.py.
+**Key functionalities:**
+* **Additional diagnostic metrics (not present in sat4_comentado.py)**:
+ * Constraint Violation Statistics computes and prints:
+    *  Total number of translators evaluated.
+    *  Total number of constraint violations.
+    *  Average number of violations per translator.
+    *  Percentage of translators with at least one violation.
+    *  Average number of violations per constraint.
+
+* **Original Translator Comparison**:
+   * Checks if the original assigned translator appears in the top 20 recommended by the model.
+   * Verifies whether the original translator passes all hard constraints of the SAT solver.
+   * Compares the original translator's penalty score against the best candidate.
+   * Prints whether the original translator is among the most suitable based on constraint satisfaction and penalty.
+
+* **Name Normalization for Matching**:
+   * Implements accent-insensitive, lowercase string normalization to robustly compare translator names across datasets.
+
+* **Output**:
+   * Full evaluation reports printed to the console for both valid and invalid translators.
+   * Prints detailed summaries of constraint violations and diagnostic metrics.
+   * Exports results to CSV with the same enriched format as sat4_comentado.py, including:
+   * SAT_valid: Whether the translator passed hard constraints.
+   * SAT_penalty: Soft constraint penalty score.
+   * SAT_reasons: Specific violated constraints.
+
+----
 
 ## How to Run
 
