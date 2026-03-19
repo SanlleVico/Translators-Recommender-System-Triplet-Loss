@@ -200,4 +200,4 @@ This script acts as a **constraint satisfaction solver**. It takes the top 20 tr
 ## 9\. UI Files (Web Interface)
 
   * `templates/index.html`: The main page of the web application where users can input the details of a new translation task.
-  * `templates/results.html`: Displays the recommended translators after the inference and SAT solver processes have completed.
+  * `templates/results.html`: Displays the recommended translators after the inference and SAT solver processes have completed. 
